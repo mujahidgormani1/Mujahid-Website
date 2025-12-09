@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dr. Mujahid Hussain – Academic Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Official academic and professional profile of Dr. Mujahid Hussain, Postdoctoral Fellow in Plant Science at the University of Manitoba, specializing in UAV-based precision agriculture, herbicide application, and sustainable crop production systems." />
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --accent: #1b74d4;
+      --accent-soft: #e3f0ff;
+      --text-main: #111827;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+      --shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+      --radius-lg: 24px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top left, #e0f2fe, #f5f5f7 45%);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-bottom: 32px;
+      align-items: stretch;
+    }
+
+    .hero-card {
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      padding: 22px 22px 18px;
+      display: flex;
+      flex: 1 1 320px;
+      gap: 20px;
+      align-items: center;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    .avatar-wrapper {
+      flex-shrink: 0;
+    }
+
+    .avatar-img {
+      width: 96px;
+      height: 96px;
+      border-radius: 26px;
+      object-fit: cover;
+      border: 3px solid #ffffff;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.25);
+    }
+
+    .hero-text h1 {
+      font-size: 1.7rem;
+      margin-bottom: 4px;
+    }
+
+    .hero-text h2 {
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .hero-meta {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #0f172a;
+      white-space: nowrap;
+    }
+
+    .contact-chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: #f9fafb;
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: #374151;
+      text-decoration: none;
+    }
+
+    .chip span.icon {
+      font-size: 0.9rem;
+    }
+
+    .chip:hover {
+      background: #eef2ff;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-content: flex-start;
+    }
+
+    .nav-pill {
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background: rgba(255, 255, 255, 0.7);
+      padding: 6px 14px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: 0.15s ease;
+      text-decoration: none;
+      color: #374151;
+      backdrop-filter: blur(10px);
+    }
+
+    .nav-pill.primary {
+      background: var(--accent);
+      color: #f9fafb;
+      box-shadow: 0 10px 35px rgba(37, 99, 235, 0.35);
+    }
+
+    .nav-pill:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      gap: 18px;
+    }
+
+    @media (max-width: 880px) {
+      main {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      header {
+        flex-direction: column;
+      }
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: var(--radius-lg);
+      padding: 18px 18px 16px;
+      margin-bottom: 14px;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .card h3 span.emoji {
+      font-size: 1.05rem;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: #374151;
+      margin-bottom: 8px;
+    }
+
+    .card ul {
+      list-style: none;
+      margin-top: 4px;
+    }
+
+    .card ul li {
+      font-size: 0.9rem;
+      padding: 4px 0;
+      border-bottom: 1px dashed #e5e7eb;
+    }
+
+    .card ul li:last-child {
+      border-bottom: none;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .pill {
+      font-size: 0.78rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #f3f4f6;
+      color: #374151;
+      white-space: nowrap;
+    }
+
+    .pub-title {
+      font-weight: 600;
+    }
+
+    .pub-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .two-col-list {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2px 18px;
+    }
+
+    @media (min-width: 960px) {
+      .two-col-list {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      }
+    }
+
+    footer {
+      margin-top: 26px;
+      font-size: 0.78rem;
+      color: #9ca3af;
+      text-align: center;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .subtle-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- HEADER / HERO -->
+    <header>
+      <section class="hero-card">
+        <div class="avatar-wrapper">
+          <!-- Replace 'profile.jpg' with your actual profile image file name -->
+          <img src="profile.jpg" alt="Portrait of Dr. Mujahid Hussain" class="avatar-img" />
+        </div>
+        <div class="hero-text">
+          <h1>Dr. Mujahid Hussain</h1>
+          <h2>Postdoctoral Fellow, Department of Plant Science</h2>
+          <div class="hero-meta">
+            Faculty of Agricultural and Food Sciences · University of Manitoba · Winnipeg, Manitoba, Canada
+          </div>
+
+          <div class="hero-tags">
+            <span class="tag">UAV-based precision agriculture</span>
+            <span class="tag">Herbicide application</span>
+            <span class="tag">Spray technology</span>
+            <span class="tag">Sustainable crop systems</span>
+          </div>
+
+          <div class="contact-chip-row">
+            <a class="chip" href="mailto:Mujahid.Hussain@umanitoba.ca">
+              <span class="icon">✉️</span><span>Institutional Email</span>
+            </a>
+            <a class="chip" href="mailto:mujahidagr@gmail.com">
+              <span class="icon">📧</span><span>Personal Email</span>
+            </a>
+            <a class="chip" href="tel:+14318778668">
+              <span class="icon">📞</span><span>+1 (431) 877-8668</span>
+            </a>
+            <a class="chip" href="https://scholar.google.com/citations?user=WCxOpbcAAAAJ&hl=en" target="_blank">
+              <span class="icon">📑</span><span>Google Scholar</span>
+            </a>
+            <a class="chip" href="https://www.researchgate.net/profile/Mujahid-Hussain-4?ev=hdr_xprf" target="_blank">
+              <span class="icon">🔬</span><span>ResearchGate</span>
+            </a>
+            <a class="chip" href="https://www.linkedin.com/in/mujahid-hussain-5ba448237/" target="_blank">
+              <span class="icon">💼</span><span>LinkedIn</span>
+            </a>
+            <a class="chip" href="https://umanitoba.ca/agricultural-food-sciences/plant-science/plant-science-faculty-and-staff" target="_blank">
+              <span class="icon">🏛️</span><span>U of M Profile</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SIMPLE NAVIGATION -->
+      <nav>
+        <a class="nav-pill primary" href="#about">About</a>
+        <a class="nav-pill" href="#research">Research</a>
+        <a class="nav-pill" href="#positions">Appointments</a>
+        <a class="nav-pill" href="#education">Education</a>
+        <a class="nav-pill" href="#publications">Publications</a>
+        <a class="nav-pill" href="#awards">Awards</a>
+        <a class="nav-pill" href="#activities">Professional Activities</a>
+        <a class="nav-pill" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <!-- LEFT COLUMN -->
+      <section>
+        <!-- About -->
+        <div id="about" class="card">
+          <h3><span class="emoji">👋</span> About</h3>
+          <p>
+            Dr. Mujahid Hussain is a Postdoctoral Fellow in the Department of Plant Science at the
+            University of Manitoba, Canada. His research focuses on UAV-based precision herbicide
+            application, spray technology, and sustainable crop production systems. By combining
+            advanced agronomic experimentation with data-driven aerial application studies, he aims
+            to improve agrochemical use efficiency, enhance crop performance, and minimize
+            environmental impact.
+          </p>
+          <p>
+            His broader research portfolio spans droplet deposition dynamics, plant growth
+            regulators, nanomaterials, and crop physiological responses under abiotic and
+            agrochemical stress, with applications across cereals, oilseeds, pulses, and other field
+            crops.
+          </p>
+        </div>
+
+        <!-- Research interests -->
+        <div id="research" class="card">
+          <h3><span class="emoji">🌱</span> Research Interests</h3>
+          <p>Key thematic areas include:</p>
+          <ul>
+            <li>UAV-based herbicide and plant growth regulator application in field crops.</li>
+            <li>Droplet deposition, spray coverage, and drift mitigation under variable field conditions.</li>
+            <li>Integration of remote sensing and digital phenotyping for yield and stress prediction.</li>
+            <li>Nanomaterial-assisted mitigation of heavy metal and abiotic stresses in crops.</li>
+            <li>Optimization of seeding rates, herbicide doses, and adjuvants for sustainable weed management.</li>
+          </ul>
+          <div class="pill-list">
+            <span class="pill">UAV & RPAS</span>
+            <span class="pill">Herbicide technology</span>
+            <span class="pill">Remote sensing</span>
+            <span class="pill">Crop stress physiology</span>
+            <span class="pill">Field experimentation</span>
+            <span class="pill">Machine learning (applications)</span>
+          </div>
+        </div>
+
+        <!-- Publications (selected) -->
+        <div id="publications" class="card">
+          <h3><span class="emoji">📚</span> Selected Publications</h3>
+          <p>
+            Dr. Hussain has authored 13 SCI-indexed research articles and one book chapter. A
+            selection of representative publications includes:
+          </p>
+          <ul>
+            <li>
+              <div class="pub-title">
+                Comparison of droplet deposition, 28-homobrassinolide dosage efficacy and
+                working efficiency of the unmanned aerial vehicle and knapsack manual
+                sprayer in the maize field.
+              </div>
+              <div class="pub-meta">
+                <em>Agronomy</em>, 2022.
+              </div>
+            </li>
+            <li>
+              <div class="pub-title">
+                Evaluation of droplet deposition and efficiency of 28-homobrassinolide
+                sprayed with unmanned aerial spraying system and electric air-pressure
+                knapsack sprayer over wheat field.
+              </div>
+              <div class="pub-meta">
+                <em>Computers and Electronics in Agriculture</em>, 2022.
+              </div>
+            </li>
+            <li>
+              <div class="pub-title">
+                Influence of exogenous 28-homobrassinolide optimized dosage and EDAH
+                application on hormone status, grain filling, and maize production.
+              </div>
+              <div class="pub-meta">
+                <em>Processes</em>, 2022.
+              </div>
+            </li>
+            <li>
+              <div class="pub-title">
+                Zinc-oxide nanoparticles ameliorated the phytotoxic hazards of cadmium
+                toxicity in maize plants by regulating primary metabolites and antioxidant activity.
+              </div>
+              <div class="pub-meta">
+                <em>Frontiers in Plant Science</em>, 2024.
+              </div>
+            </li>
+            <li>
+              <div class="pub-title">
+                Tryptophan seed treatment improves morphological, biochemical, and
+                photosynthetic attributes of sunflower under cadmium stress.
+              </div>
+              <div class="pub-meta">
+                <em>Plants</em>, 2024.
+              </div>
+            </li>
+            <li>
+              <div class="pub-title">
+                Assessing the efficiency of UAV for pesticide application in disease
+                management of peanut crop.
+              </div>
+              <div class="pub-meta">
+                <em>Pest Management Science</em>, 2024.
+              </div>
+            </li>
+          </ul>
+          <p style="font-size:0.82rem; color:var(--text-muted); margin-top:6px;">
+            A complete and up-to-date publication list is available on
+            <a href="https://scholar.google.com/citations?user=WCxOpbcAAAAJ&hl=en" target="_blank">Google Scholar</a>
+            and
+            <a href="https://www.researchgate.net/profile/Mujahid-Hussain-4?ev=hdr_xprf" target="_blank">ResearchGate</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN -->
+      <aside>
+        <!-- Positions / Appointments -->
+        <div id="positions" class="card">
+          <h3><span class="emoji">🧪</span> Academic & Research Appointments</h3>
+          <ul>
+            <li>
+              <span class="pub-title">Postdoctoral Fellow</span><br />
+              Department of Plant Science, University of Manitoba, Canada<br />
+              <span class="pub-meta">2025 – present</span>
+            </li>
+            <li>
+              <span class="pub-title">Postdoctoral Researcher</span><br />
+              College of Agricultural Engineering and Food Science, Shandong University of Technology, China<br />
+              <span class="pub-meta">2022 – 2024</span>
+            </li>
+            <li>
+              <span class="pub-title">Research Associate</span><br />
+              Shandong Academy of Agricultural Sciences, Jinan, China<br />
+              <span class="pub-meta">2019 – 2021</span>
+            </li>
+            <li>
+              <span class="pub-title">Research Assistant</span><br />
+              University of Agriculture Faisalabad, Pakistan<br />
+              <span class="pub-meta">2017 – 2018</span>
+            </li>
+            <li>
+              <span class="pub-title">Intern / Trainee</span><br />
+              Central Cotton Research Institute (CCRI), Multan, Pakistan, and associated research stations<br />
+              <span class="pub-meta">2012 – 2014</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Education -->
+        <div id="education" class="card">
+          <h3><span class="emoji">🎓</span> Education</h3>
+          <ul>
+            <li>
+              <span class="pub-title">Ph.D. in Agronomy</span><br />
+              China Agricultural University, Beijing, China<br />
+              <span class="pub-meta">
+                Thesis: Influence of plant growth regulator 28-homobrassinolide on growth and development of wheat and maize using UAV and knapsack sprayers.
+              </span>
+            </li>
+            <li>
+              <span class="pub-title">M.Sc. (Hons) Agronomy</span><br />
+              University of Agriculture Faisalabad, Pakistan<br />
+              <span class="pub-meta">
+                Thesis: Simulation of canopy development and yield of hybrid pearl millet under temporal variation and spacing.
+              </span>
+            </li>
+            <li>
+              <span class="pub-title">B.Sc. (Hons) Agriculture</span><br />
+              Bahauddin Zakariya University, Multan, Pakistan
+            </li>
+          </ul>
+        </div>
+
+        <!-- Awards -->
+        <div id="awards" class="card">
+          <h3><span class="emoji">🏅</span> Honours & Awards</h3>
+          <ul>
+            <li>
+              <span class="pub-title">Chinese Government Scholarship</span><br />
+              China Scholarship Council – full support during Ph.D. studies.
+            </li>
+            <li>
+              <span class="pub-title">Postdoctoral Research Grant</span><br />
+              Shandong University of Technology – research funding during postdoctoral fellowship.
+            </li>
+          </ul>
+        </div>
+
+        <!-- Activities -->
+        <div id="activities" class="card">
+          <h3><span class="emoji">🌍</span> Professional Activities</h3>
+          <p class="subtle-label">Editorial & Reviewing</p>
+          <ul>
+            <li>Associate Editor for an SCI-indexed journal in the field of agriculture.</li>
+            <li>Active reviewer for several international, peer-reviewed journals.</li>
+          </ul>
+          <p class="subtle-label" style="margin-top:8px;">Conferences & Seminars</p>
+          <ul>
+            <li>Speaker, 13th International Conference on Precision Agriculture Aviation, Shenzhen, China (2023).</li>
+            <li>Participant and presenter, International Conference on Green Agriculture, Zibo, China (2024).</li>
+            <li>Contributor to multiple workshops and seminars on climate risk, crop modeling, and sustainable agriculture.</li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div id="contact" class="card">
+          <h3><span class="emoji">📬</span> Contact</h3>
+          <p>
+            For research collaboration, student supervision, consulting, or speaking invitations,
+            please reach out using the details below.
+          </p>
+          <p style="font-size:0.9rem;">
+            <strong>Email (institutional):</strong>
+            <a href="mailto:Mujahid.Hussain@umanitoba.ca">Mujahid.Hussain@umanitoba.ca</a><br />
+            <strong>Email (personal):</strong>
+            <a href="mailto:mujahidagr@gmail.com">mujahidagr@gmail.com</a><br />
+            <strong>Phone / WhatsApp (Canada):</strong> +1 (431) 877-8668<br />
+            <strong>Affiliation:</strong> Department of Plant Science, Faculty of Agricultural and Food Sciences,<br />
+            University of Manitoba, Winnipeg, Manitoba, Canada.
+          </p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Mujahid Hussain · Academic & Professional Profile
+    </footer>
+  </div>
+
+  <script>
+    // Set current year automatically
+    document.getElementById("year").textContent =
+      new Date().getFullYear().toString();
+  </script>
+</body>
+</html>
